@@ -1,0 +1,21 @@
+{
+  "name": "samvaad-society-news",
+  "version": "1.0.0",
+  "description": "Resilient hyperlocal news platform for housing societies",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "build": "cd frontend && npm install && npm run build",
+    "start": "cd backend && npm install && node server.js",
+    "dev": "cd backend && npm run dev"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "housing-society",
+    "news",
+    "offline-first",
+    "pwa"
+  ],
+  "license": "MIT"
+}

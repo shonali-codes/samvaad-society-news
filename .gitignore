@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+frontend/build/
+frontend/dist/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database
+backend/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Uploads (user generated)
+backend/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
